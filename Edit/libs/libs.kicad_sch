@@ -1,0 +1,290 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4d0f633b-0e84-44b4-8bb6-1709af6b67b2")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 160.02 59.69)
+		(size 25.4 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "55c31819-046c-4ad8-8332-9598c10e9f16")
+		(property "Sheetname" "GEN_DIL4"
+			(at 160.02 58.9784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GEN_DIL4.kicad_sch"
+			(at 160.02 83.1346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "libs"
+				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 107.95 35.56)
+		(size 26.67 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6c7088c9-0b0c-4b6d-bbd9-0dd16ffe756e")
+		(property "Sheetname" "DC-DC SY8088"
+			(at 107.95 34.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DC-DC SY8088.kicad_sch"
+			(at 107.95 53.9246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "libs"
+				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 72.39)
+		(size 20.32 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7870b91c-6073-4043-a9c5-d42ae90498f1")
+		(property "Sheetname" "Untitled Sheet"
+			(at 88.9 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USBI2S_CT7601.kicad_sch"
+			(at 88.9 93.2946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "libs"
+				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 49.53 26.67)
+		(size 31.75 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "87447331-f471-47a7-9501-09263e4b5c38")
+		(property "Sheetname" "DC-DC LP2985"
+			(at 49.53 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DC-DC_LP2985.kicad_sch"
+			(at 49.53 50.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "libs"
+				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 44.45 63.5)
+		(size 12.7 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a71c5bca-4ba3-4d8a-b20f-56695ac7408f")
+		(property "Sheetname" "DC-DC 3V3"
+			(at 44.45 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dcdc_sy8088.kicad_sch"
+			(at 44.45 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "libs"
+				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210.82 43.18)
+		(size 55.88 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f3ce6716-a4ca-498a-a940-9249522f0531")
+		(property "Sheetname" "DAC_AK4490"
+			(at 210.82 42.4684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DAC_AK4490.kicad_sch"
+			(at 210.82 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "libs"
+				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
