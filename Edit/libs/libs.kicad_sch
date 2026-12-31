@@ -6,6 +6,52 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
+		(at 107.95 104.14)
+		(size 26.67 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1f1af34c-5a49-44a5-85fb-4006f37d4606")
+		(property "Sheetname" "DC-DC_TPS7A3001"
+			(at 107.95 103.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DC-DC_TPS7A3001.kicad_sch"
+			(at 107.95 127.5846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "libs"
+				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 160.02 59.69)
 		(size 25.4 22.86)
 		(exclude_from_sim no)
@@ -144,6 +190,52 @@
 		)
 	)
 	(sheet
+		(at 48.26 100.33)
+		(size 22.86 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "78ee304b-63f2-490a-a60f-f019d29d17b0")
+		(property "Sheetname" "DC-DC_TPS7A4901"
+			(at 48.26 99.6184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "DC_DC_TPS7A4901.kicad_sch"
+			(at 48.26 121.2346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "libs"
+				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 49.53 26.67)
 		(size 31.75 22.86)
 		(exclude_from_sim no)
@@ -185,6 +277,52 @@
 			(project "libs"
 				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 170.18 109.22)
+		(size 53.34 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "87b81e76-8c82-424f-97b2-1465c4766713")
+		(property "Sheetname" "LPF_FULL_VOLTAGE"
+			(at 170.18 108.5084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LPF_FULL_VOLTAGE.kicad_sch"
+			(at 170.18 149.1746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "libs"
+				(path "/4d0f633b-0e84-44b4-8bb6-1709af6b67b2"
+					(page "10")
 				)
 			)
 		)
